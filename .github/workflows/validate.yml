@@ -2,9 +2,9 @@ name: Validate Skill
 
 on:
   push:
-    branches: [main]
+    branches: [Localhost]
   pull_request:
-    branches: [main]
+    branches: [Localhost]
 
 jobs:
   validate:
